@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jägermeister - La Leyenda Alemana</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>JÄGERMEISTER</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">JÄGERMEISTER</h1>
+            <p class="hero-subtitle">La Leyenda del Cazador Maestro</p>
+            <button class="cta-button" id="exploreBtn">Descubre la Historia</button>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Sección de Características -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Una Experiencia Única</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>56 Hierbas</h3>
+                    <p>Una mezcla secreta de hierbas, raíces y frutas de todo el mundo</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❄️</div>
+                    <h3>Servido Frío</h3>
+                    <p>Mejor disfrutado a -18°C para una experiencia perfecta</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🦌</div>
+                    <h3>Tradición Alemana</h3>
+                    <p>Desde 1935, una receta que perdura a través del tiempo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes Interactiva -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galería</h2>
+            <p class="section-subtitle">Disfruta un deliciosos coctel con este elixir de los tragos!.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-img="1">
+                    <img src="https://i.pinimg.com/736x/5a/95/26/5a9526f614eb94e977eb5d247a5ea1b1.jpg" alt="Jägermeister Botella">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-img="2">
+                    <img src="https://i.pinimg.com/1200x/61/e5/79/61e5799116bef2bf13de0b3f9a312a78.jpg" alt="Jägermeister Shot">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-img="3">
+                    <img src="https://i.pinimg.com/736x/7e/94/77/7e94774eb00f6af62f88276804f4b5da.jpg" alt="Jägermeister Bar">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-img="4">
+                    <img src="https://i.pinimg.com/1200x/a5/ce/39/a5ce39b4b4426648f6e06ffbd1290151.jpg" alt="Jägermeister Cocktail">
+                    <div class="gallery-overlay">
+                        <span>Ver más</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para Galería -->
+    <div class="modal" id="galleryModal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div class="modal-caption" id="caption"></div>
+    </div>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2 class="section-title">Últimas Noticias</h2>
+            <article class="blog-post">
+                <header class="blog-header">
+                    <h3>El Arte de Disfrutar Jägermeister</h3>
+                    <div class="blog-meta">
+                        <span class="blog-date">15 de Noviembre, 2025</span>
+                        <span class="blog-author">Por: Master Bartender</span>
+                    </div>
+                </header>
+                <div class="blog-content">
+                    <img src="https://i.pinimg.com/1200x/f2/9d/7a/f29d7ae59347b7a0121563296fa072c3.jpg" alt="Jägermeister Cocktails" class="blog-image">
+                    <p>Jägermeister no es solo una bebida, es toda una experiencia sensorial. Desde su característico sabor herbal hasta su ritual de servicio helado, cada aspecto ha sido diseñado para crear momentos memorables.</p>
+                    <p>La receta secreta de 56 ingredientes botánicos ha sido guardada celosamente desde su creación en 1935. Hierbas aromáticas, raíces exóticas, frutas cuidadosamente seleccionadas y especias se combinan en una danza perfecta de sabores.</p>
+                    <p>El proceso de maceración dura más de un año, permitiendo que cada ingrediente aporte su carácter único. Luego, la mezcla descansa en barriles de roble, donde adquiere su suavidad característica y su color ámbar profundo.</p>
+                    <blockquote>
+                        "Das ist kein gewöhnlicher Schnaps" - No es un licor ordinario
+                    </blockquote>
+                    <p>La temperatura ideal de servicio a -18°C no es caprichosa. A esta temperatura, los aceites esenciales de las hierbas se expresan en su máximo esplendor, creando una textura sedosa que envuelve el paladar.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>JÄGERMEISTER</h3>
+                    <p>La leyenda alemana desde 1935</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Acerca de</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/?locale=es_LA" class="social-link">Facebook</a>
+                        <a href="https://www.instagram.com/" class="social-link">Instagram</a>
+                        <a href="https://x.com/?lang=es" class="social-link">Twitter</a>
+                        <a href="https://www.youtube.com/" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jägermeister. Todos los derechos reservados. | Bebe Responsablemente</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

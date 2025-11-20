@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Jägermeister</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>JÄGERMEISTER</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="contact.html" class="active">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">Contáctanos</h1>
+            <p class="page-subtitle">Estamos aquí para responder tus preguntas</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Formulario de Contacto -->
+                <div class="contact-form-wrapper">
+                    <h2>Envíanos un Mensaje</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Asunto *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta General</option>
+                                <option value="distribucion">Distribución</option>
+                                <option value="eventos">Eventos</option>
+                                <option value="prensa">Prensa</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="age" name="age" required>
+                                <span>Confirmo que soy mayor de 18 años *</span>
+                            </label>
+                            <span class="error-message" id="ageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span>Deseo recibir novedades y promociones</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-button">Enviar Mensaje</button>
+                    </form>
+
+                    <!-- Mensaje de Éxito -->
+                    <div class="success-message" id="successMessage">
+                        <div class="success-icon">✓</div>
+                        <h3>¡Mensaje Enviado!</h3>
+                        <p>Gracias por contactarnos. Te responderemos pronto.</p>
+                    </div>
+                </div>
+
+                <!-- Información de Contacto -->
+                <div class="contact-info">
+                    <h2>Información de Contacto</h2>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Dirección</h3>
+                        <p>Jägermeister SE<br>
+                        Postfach 1301<br>
+                        38003 Wolfenbüttel<br>
+                        Alemania</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Teléfono</h3>
+                        <p>+49 (0) 5331 81-0</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>info@jagermeister.com</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">🕒</div>
+                        <h3>Horario de Atención</h3>
+                        <p>Lunes - Viernes<br>
+                        9:00 AM - 6:00 PM (CET)</p>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>Síguenos</h3>
+                        <div class="social-links-contact">
+                            <a href="#" class="social-icon">
+                                <span>f</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <span>📷</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <span>🐦</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <span>▶</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa / Distribuidores -->
+            <div class="distributors-section">
+                <h2 class="section-title">Encuentra un Distribuidor</h2>
+                <p class="section-subtitle">Busca dónde comprar Jägermeister cerca de ti</p>
+                <div class="distributors-grid">
+                    <div class="distributor-card">
+                        <h3>🌎 América Latina</h3>
+                        <p>Encuentra distribuidores autorizados en toda Latinoamérica</p>
+                        <button class="distributor-button">Ver Distribuidores</button>
+                    </div>
+                    <div class="distributor-card">
+                        <h3>🌍 Europa</h3>
+                        <p>Red de distribución en todos los países europeos</p>
+                        <button class="distributor-button">Ver Distribuidores</button>
+                    </div>
+                    <div class="distributor-card">
+                        <h3>🌏 Asia & Oceanía</h3>
+                        <p>Presencia en los principales mercados asiáticos</p>
+                        <button class="distributor-button">Ver Distribuidores</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Rápido -->
+            <div class="faq-section">
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3 class="faq-question">¿Cuál es la mejor forma de servir Jägermeister?</h3>
+                        <div class="faq-answer">
+                            <p>Jägermeister se disfruta mejor a -18°C. Mantén la botella en el congelador y sírvela en vasos helados.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">¿Cuáles son los ingredientes?</h3>
+                        <div class="faq-answer">
+                            <p>Jägermeister contiene 56 hierbas, flores, raíces y frutas. La receta exacta es un secreto guardado celosamente.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">¿Dónde puedo comprar productos oficiales?</h3>
+                        <div class="faq-answer">
+                            <p>Puedes encontrar Jägermeister en tiendas de licores, supermercados y bares autorizados. Contacta a nuestros distribuidores locales.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">¿Ofrecen tours en la fábrica?</h3>
+                        <div class="faq-answer">
+                            <p>Sí, ofrecemos tours guiados en nuestra sede en Wolfenbüttel, Alemania. Reserva con anticipación a través de nuestro sitio web.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>JÄGERMEISTER</h3>
+                    <p>La leyenda alemana desde 1935</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Acerca de</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jägermeister. Todos los derechos reservados. | Bebe Responsablemente</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
